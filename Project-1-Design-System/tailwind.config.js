@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{ts,tsx}','./stories/**/*.{ts,tsx}'],theme:{extend:{colors:{brand:'var(--eds-color-brand)'},borderRadius:{card:'var(--eds-radius-md)'}}},plugins:[]};

@@ -1,0 +1,15 @@
+{
+  "name": "@parisharma/enterprise-design-system",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Accessible, themeable React component library built with TypeScript and Tailwind-friendly design tokens.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {".": {"types": "./dist/types/index.d.ts", "import": "./dist/index.js", "require": "./dist/index.cjs"}, "./styles.css": "./dist/styles.css"},
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {"dev": "vite", "build": "tsc -b && vite build", "build:lib": "tsc -p tsconfig.lib.json && vite build --config vite.lib.config.ts", "storybook": "storybook dev -p 6006", "build-storybook": "storybook build", "test": "vitest run", "test:watch": "vitest", "typecheck": "tsc --noEmit"},
+  "peerDependencies": {"react": ">=18", "react-dom": ">=18"},
+  "devDependencies": {"@storybook/addon-essentials": "^8.4.7", "@storybook/react-vite": "^8.4.7", "@testing-library/jest-dom": "^6.6.3", "@testing-library/react": "^16.1.0", "@testing-library/user-event": "^14.5.2", "@types/react": "^18.3.12", "@types/react-dom": "^18.3.1", "@vitejs/plugin-react": "^4.3.4", "autoprefixer": "^10.4.20", "jsdom": "^25.0.1", "postcss": "^8.4.49", "react": "^18.3.1", "react-dom": "^18.3.1", "storybook": "^8.4.7", "tailwindcss": "^3.4.16", "typescript": "~5.6.2", "vite": "^5.4.11", "vitest": "^2.1.5", "@vitest/coverage-v8": "^2.1.5"}
+}
